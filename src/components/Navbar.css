@@ -1,0 +1,92 @@
+/* NAVBAR GENERAL */
+.navbar {
+  width: 100%;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  background: #FF8100;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  font-family: 'Inter', sans-serif;
+}
+
+/* IZQUIERDA */
+.nav-left .logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  text-decoration: none;
+}
+
+/* CENTRO */
+.nav-center {
+  display: flex;
+  gap: 36px;
+  flex: 1;
+  justify-content: center;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 1rem;
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+  transition: 0.2s ease;
+}
+
+.nav-item:hover {
+  transform: translateY(-1px);
+}
+
+/* Iconos */
+.icon {
+  font-size: 1.2rem;
+}
+
+/* DERECHA - SIGN UP */
+.nav-right {
+  display: flex;
+  align-items: center;
+}
+
+.signup-btn {
+  padding: 8px 16px;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: 0.2s ease;
+  border: 2px solid white;   /* borde blanco delgado */
+}
+
+.signup-btn:hover {
+  background: #dd6f00;
+  color: white;              /* asegura texto blanco en hover */
+  transform: translateY(-1px);
+  border-color: white;       /* mantiene el borde blanco */
+}
+
+
+.nav-item img,
+.logo img,
+.nav-icon {
+  width: 42px;      /* tamaño del icono */
+  height: 42px;
+  object-fit: contain;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.nav-item img:hover,
+.logo img:hover {
+  transform: scale(1.12); /* efecto suave */
+}
+
+

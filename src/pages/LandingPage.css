@@ -1,0 +1,307 @@
+/* ===================== RESET ===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+.landing {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* ===================== HERO ===================== */
+.hero-img {
+  width: 100%;
+  height: 761px;
+  object-fit: cover;
+}
+
+/* Texto bajo el hero */
+.hero-subtext {
+  text-align: center;
+  font-size: 1.6rem;
+  padding: 25px 0;
+  font-weight: 600;
+}
+
+/* ===================== GALERÍA ===================== */
+.gallery-section {
+  width: 100%;
+  overflow: hidden;
+  margin: 40px 0;
+}
+
+.gallery-track {
+  display: flex;
+  gap: 80px;
+  animation: slideGallery 25s linear infinite; /* MÁS LENTO */
+}
+
+/* Todas las imágenes del mismo tamaño y en 16:9 */
+.gallery-track img {
+  width: 70%;
+  aspect-ratio: 16 / 11;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Animación continua */
+@keyframes slideGallery {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+
+
+
+
+/* ===================== HISTORIA ===================== */
+.history-section {
+  width: 100%;
+  padding: 50px 5%;
+}
+
+.history-section h2 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.history-container {
+  display: flex;
+  gap: 40px;
+}
+
+/* ---- IZQUIERDA ---- */
+.history-left {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.history-small-img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* ---- DERECHA ---- */
+.history-right {
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-align: justify;
+}
+
+.history-images-row {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.history-images-row img {
+  width: 50%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* ===================== EVENTOS ===================== */
+.events-section {
+  width: 100%;
+  padding: 60px 5%;
+  text-align: center;
+}
+
+.events-section h2 {
+  font-size: 2rem;
+}
+
+.events-subtitle {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  margin-bottom: 40px;
+  opacity: 0.8;
+}
+
+.events-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.event-card {
+  width: 340px;
+  background: #e9e9e9;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-4px);
+}
+
+.event-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+.event-card-footer {
+  padding: 20px;
+  text-align: center;
+  color: white;
+}
+
+.green {
+  background: #0c6d3d;
+}
+
+.event-card-footer h4 {
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+}
+
+.event-card-footer a {
+  color: #fff;
+  font-weight: bold;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* ===================== CTA FINAL ===================== */
+.cta-section {
+  margin-top: 60px;
+  display: flex;
+  width: 100%;
+  min-height: 420px;
+}
+
+.cta-left,
+.cta-right {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cta-right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cta-textbox {
+  width: 80%;
+  padding: 20px;
+  text-align: justify;
+}
+
+.cta-textbox h3 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.cta-textbox p {
+  margin-bottom: 25px;
+}
+
+.cta-button {
+  display: block;
+  margin: 0 auto;
+  padding: 12px 28px;
+  font-size: 1rem;
+  background: #0c6d3d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.cta-button:hover {
+  background: #0a5730;
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 1024px) {
+  .history-container {
+    flex-direction: column;
+  }
+
+  .history-left,
+  .history-right {
+    width: 100%;
+  }
+
+  .cta-section {
+    flex-direction: column;
+  }
+
+  .cta-left,
+  .cta-right {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-img {
+    height: 480px;
+  }
+
+  .gallery-track img {
+    height: 200px;
+  }
+
+  .event-card {
+    width: 100%;
+    max-width: 350px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-img {
+    height: 350px;
+  }
+
+  .events-section {
+    padding: 40px 3%;
+  }
+}
+
+/* ===================== COLORES POR SECCIÓN ===================== */
+
+.landing {
+  background: #ffffff;
+}
+
+.hero {
+  background: #ffffff; /* Rojo pastel */
+}
+
+.hero-subtext {
+  background: #ffffff;
+}
+
+.gallery-section {
+  background: #ffffff; /* Verde pastel */
+}
+
+.history-section {
+  background: #F2F2F2; /* Azul pastel */
+}
+
+.events-section {
+  background: #ffffff; /* Amarillo pastel */
+}
+
+.cta-section {
+  background: #F2F2F2; /* Celeste pastel */
+}
+

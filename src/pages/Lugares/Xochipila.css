@@ -1,0 +1,94 @@
+.cruz-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- HERO --- */
+.cruz-hero {
+  position: relative;
+  width: 100%;
+}
+
+.cruz-hero-img {
+  width: 100%;
+  height: 700px;
+  object-fit: cover;
+}
+
+.cruz-hero-title {
+  position: absolute;
+  bottom: 20px;
+  left: 30px;
+  color: white;
+  font-size: 40px;
+  font-weight: 800;
+  text-shadow: 2px 2px 8px black;
+}
+
+/* --- TEXTO PRINCIPAL --- */
+.cruz-texto {
+  max-width: 900px;
+  margin: 40px auto;
+  text-align: justify;
+  font-size: 18px;
+  line-height: 1.7;
+  padding: 0 20px;
+}
+
+/* --- SECCIÓN INFO (LLEGAR + MAPA) --- */
+.cruz-info {
+  display: flex;
+  justify-content: center;   /* Centra horizontalmente */
+  align-items: center;       /* Centra verticalmente */
+  width: 65%;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.cruz-llegar,
+.cruz-mapa {
+  flex: 1;                   /* Ambas mitades igual tamaño */
+  display: flex;
+  justify-content: center;   /* Centra contenido */
+  align-items: center;
+  text-align: center;
+}
+
+.cruz-llegar h2 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.cruz-mapa iframe {
+  border: none;
+  border-radius: 0px;
+}
+
+
+/* --- FORMULARIO 2x2 --- */
+.cruz-form {
+  margin: 40px auto;
+  width: 90%;
+  max-width: 900px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-grid input,
+.form-grid textarea {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+}
+
+.form-grid textarea {
+  grid-column: span 2;
+  resize: vertical;
+  height: 140px;
+}
