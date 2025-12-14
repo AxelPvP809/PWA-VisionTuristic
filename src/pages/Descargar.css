@@ -1,0 +1,149 @@
+/* ===== SECCIÓN GENERAL ===== */
+.descargar-section {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.titulo-seccion {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: bold;
+}
+
+
+
+/* ===== CONTENEDORES BASE ===== */
+.contenedor {
+  display: grid;
+  gap: 20px;
+  margin-bottom: 40px;
+  align-self: center;
+  align-content: center;
+}
+
+
+
+/* ===== CONTENEDOR 1 (dos columnas) ===== */
+.contenedor-1 {
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+}
+
+.columna-img {
+  width: 100%;
+}
+
+.img-169 {
+  width: 100%;
+  aspect-ratio: 16/9; /* Garantiza que sea 16:9 */
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.columna-texto h3 {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: black;
+}
+
+
+
+/* ===== CONTENEDOR 2 (dos columnas + fondo gris) ===== */
+.contenedor-2 {
+  grid-template-columns: 1fr 1fr;
+  background: #F2F2F2;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.columna-texto p {
+  text-align: justify;
+  line-height: 1.6;
+}
+
+
+
+/* ===== CONTENEDOR 3 (imagen + botón) ===== */
+.contenedor-3 {
+  text-align: center;
+  align-items: center;
+  align-self: center;
+  align-content: center;
+}
+
+.img-full {
+  width: 70%;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+
+
+/* ===== BOTÓN DESCARGAR ===== */
+.btn-descargar {
+  display: inline-block;
+  padding: 12px 22px;
+  background: #0077cc;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: 0.2s;
+}
+
+.btn-descargar:hover {
+  background: #005fa3;
+}
+
+
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .contenedor-1,
+  .contenedor-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .columna-texto h3 {
+    text-align: center;
+    margin-top: 10px;
+  }
+}
+
+/* ===== CONTENEDOR 3 (imagen + botón) ===== */
+.contenedor-3 {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* CENTRA horizontal */
+  justify-content: center; /* CENTRA vertical */
+  gap: 20px;
+}
+
+.img-full {
+  width: 60%;           /* Más pequeña y centrada */
+  max-width: 500px;     /* Límite para pantallas grandes */
+  border-radius: 12px;
+  display: block;
+  margin: 0 auto;       /* Asegura centrado */
+}
+
+/* ===== BOTÓN DESCARGAR (más pequeño) ===== */
+.btn-descargar {
+  display: inline-block;
+  padding: 10px 16px;   /* más pequeño */
+  background: #0077cc;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.9rem;    /* más chico */
+  transition: 0.2s;
+}
+
+.btn-descargar:hover {
+  background: #005fa3;
+}

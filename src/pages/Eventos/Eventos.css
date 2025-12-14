@@ -1,0 +1,167 @@
+/* =====================
+   WRAPPER GENERAL
+===================== */
+.eventos-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  width: 100%;
+  min-height: 70vh;
+  padding: 10%;
+  padding-top: 1%;
+  padding-bottom: 1%;
+}
+
+/* =====================
+   COLUMNA 1
+===================== */
+.eventos-col-1 {
+  background: #4D8903;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  text-align: left;
+  border-radius: 8px;
+  margin-right: 100px;
+}
+
+.eventos-col-1 h2 {
+  color: white;
+  font-size: 50px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* =====================
+   COLUMNAS 2 y 3
+===================== */
+.eventos-col-2,
+.eventos-col-3 {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 10px;
+  padding: 10px;
+}
+
+/* =====================
+   TARJETAS DE EVENTOS
+===================== */
+.event-box {
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: left;
+}
+
+/* ==== TEXTOS DE EVENTOS ==== */
+.evento-fecha,
+.evento-lugar {
+  font-size: 0.8rem;
+  color: #666;
+  text-align: left;
+}
+
+.evento-titulo {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #222;
+  text-align: left;
+}
+
+/* =====================
+   TARJETAS TIPO RECTÁNGULO
+   (SI SIGUES USÁNDOLAS)
+===================== */
+.evento-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 8px;
+}
+
+.evento-top {
+  background: #168EA2;
+  color: white;
+  padding: 12px 16px;
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+  border-radius: 6px;
+  margin-right: 350px;
+}
+
+.evento-bottom {
+  background: #168EA2;
+  color: white;
+  padding: 100px 16px;
+  font-size: 20px;
+  font-weight: 600;
+  border-radius: 6px;
+  text-align: center;
+  margin-right: 100px;
+}
+
+.evento-top2 {
+  background: #790B41;
+  color: white;
+  padding: 12px 16px;
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+  border-radius: 6px;
+  margin-right: 350px;
+}
+
+.evento-bottom2 {
+  background: #790B41;
+  color: white;
+  padding: 100px 16px;
+  font-size: 20px;
+  font-weight: 600;
+  border-radius: 6px;
+  text-align: center;
+  margin-right: 100px;
+}
+/* ============================
+   TARJETAS EVENTOS (event-box2)
+=============================== */
+.event-box2 {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;   /* <<< CENTRA VERTICALMENTE */
+  gap: 8px;
+  text-align: left;          /* <<< ALINEADO A LA IZQUIERDA */
+  width: 100%;
+  height: 100%;              /* Para que pueda centrarse dentro del grid */
+}
+
+/* Fecha del evento */
+.evento-fecha {
+  font-size: 0.9rem;
+  color: #4D8903;
+  font-weight: 600;
+}
+
+/* Título */
+.evento-titulo {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #222;
+  line-height: 1.3;
+}
+
+/* Lugar */
+.evento-lugar {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+
